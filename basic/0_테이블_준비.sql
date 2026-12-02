@@ -102,7 +102,7 @@ INSERT INTO person (name, gender, birthday, job_code) VALUES
 ('Jane Austen', 'F', '1775-12-16', 'J0000018'),
 ('Ernest Hemingway', 'M', '1899-07-21', 'J0000018'),
 ('William Shakespeare', 'M', '1564-04-23', 'J0000018'),
-('Virginia Woolf', 'F', '1882-01-25', 'J0000018');
+('Virginia Woolf', 'F', '1882-01-25', 'J0000018'),
 ('David Bowie', 'M', '1947-01-08', 'J0000002'), -- Singer
 ('David Bowie', 'M', '1947-01-08', 'J0000003'), -- Actor
 ('Donald Glover', 'M', '1983-09-25', 'J0000002'), -- Singer
@@ -190,7 +190,7 @@ INSERT INTO person (name, gender, birthday, job_code) VALUES
 ('Jane Austen', 'F', '1775-12-16', 'J0000018'),
 ('Ernest Hemingway', 'M', '1899-07-21', 'J0000018'),
 ('William Shakespeare', 'M', '1564-04-23', 'J0000018'),
-('Virginia Woolf', 'F', '1882-01-25', 'J0000018');
+('Virginia Woolf', 'F', '1882-01-25', 'J0000018'),
 ('David Bowie', 'M', '1947-01-08', 'J0000002'), -- Singer
 ('David Bowie', 'M', '1947-01-08', 'J0000003'), -- Actor
 ('Donald Glover', 'M', '1983-09-25', 'J0000002'), -- Singer
